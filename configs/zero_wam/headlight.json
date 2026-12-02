@@ -1,0 +1,14 @@
+{
+  "video_heads": "configs/zero_wam/heads/next_interaction.json",
+  "action_heads": "configs/zero_wam/heads/motion.json",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "warmup_steps": 200,
+  "min_lr_ratio": 0.1,
+  "num_steps": 2000,
+  "save_interval": 500,
+  "crop_frames": 41,
+  "holdout": "configs/zero_wam/holdout_episodes.json",
+  "seed": 1
+}

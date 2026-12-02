@@ -1,0 +1,4 @@
+websockets
+msgpack
+pyyaml
+typing_extensions

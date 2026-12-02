@@ -1,0 +1,4 @@
+pytest
+av
+pandas
+huggingface_hub

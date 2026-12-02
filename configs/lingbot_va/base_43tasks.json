@@ -1,0 +1,13 @@
+{
+  "init": "checkpoints/lingbot_va/lingbot-va-base/transformer",
+  "learning_rate": 1e-05,
+  "batch_size": 16,
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "warmup_steps": 200,
+  "min_lr_ratio": 0.1,
+  "lr_decay_start": 9000,
+  "num_steps": 10000,
+  "save_interval": 10000,
+  "seed": 0
+}
